@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['src/**','src-tauri/**','package.json','vite.config.ts','tsconfig.json']
+    paths: ['src/**','src-tauri/**','package.json','vite.config.ts','tsconfig.json','.github/workflows/**']
 jobs:
   build:
     runs-on: windows-latest
